@@ -1,0 +1,72 @@
+.transaction-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.transaction-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.transaction-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.dot-income { background: var(--color-income); }
+.dot-expense { background: var(--color-expense); }
+
+.transaction-title {
+  font-weight: 600;
+}
+
+.transaction-meta {
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.transaction-notes {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.transaction-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0;
+}
+
+.link-btn-danger {
+  color: var(--color-danger);
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}

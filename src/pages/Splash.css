@@ -1,0 +1,70 @@
+.splash-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-primary-light) 100%);
+  padding: var(--space-md);
+}
+
+.splash-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-xl);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+.splash-mark {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto var(--space-md) auto;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  font-family: var(--font-display);
+}
+
+.splash-card h1 {
+  font-size: 24px;
+}
+
+.splash-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.splash-btn {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.splash-btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+}
+.splash-btn-primary:hover {
+  background: var(--color-primary-dark);
+  text-decoration: none;
+}
+
+.splash-btn-secondary {
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+.splash-btn-secondary:hover {
+  text-decoration: none;
+  background: var(--color-primary-light);
+}
